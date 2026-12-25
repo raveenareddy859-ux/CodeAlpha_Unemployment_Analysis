@@ -37,7 +37,3 @@ Project Workflow
 Conclusion
 
 This project explores unemployment patterns in India and highlights the importance of skill development, job creation and employment opportunities.
-
-Author
-
-CodeAlpha Data Science Internship Project
